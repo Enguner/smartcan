@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Smart Can: a student-designed concept for smarter household waste sorting. Explore the concept and frequently asked questions.">
+<title>Smart Can — Waste less. Live smarter.</title>
+<style>
+:root{--ink:#182a23;--muted:#58675e;--green:#215a42;--light:#eff5ed;--paper:#fbfcf8;--line:#dce4da;--white:#fff;--radius:22px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+a{color:inherit;text-decoration:none}
+a:focus-visible,summary:focus-visible{outline:3px solid #347b54;outline-offset:5px;border-radius:6px}
+.skip{position:absolute;left:12px;top:-80px;padding:12px;background:white;z-index:10}.skip:focus{top:12px}
+.wrap{max-width:1080px;margin:auto;padding:0 28px}
+header{border-bottom:1px solid var(--line)}
+header .wrap{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.logo{display:inline-flex;align-items:center;gap:10px;font-size:21px;font-weight:760;letter-spacing:-1px}
+.logo svg{width:32px;height:32px}
+nav{display:flex;align-items:center;gap:24px;color:var(--muted);font-size:14px;font-weight:650}
+nav a:hover{text-decoration:underline}
+section{padding:72px 0}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:40px;min-height:530px}
+.eyebrow{font-size:12px;letter-spacing:2px;text-transform:uppercase;font-weight:750;color:var(--green);margin:0 0 16px}
+h1,h2,h3,p{margin-top:0}
+h1{font-size:clamp(42px,6.8vw,78px);line-height:1.04;letter-spacing:-.065em;margin-bottom:22px}
+h1 span{color:var(--green)}
+h2{font-size:clamp(30px,4vw,43px);line-height:1.15;letter-spacing:-.04em;margin-bottom:14px}
+h3{font-size:20px;line-height:1.3;margin-bottom:9px;letter-spacing:-.02em}
+p{color:var(--muted)}
+.lead{max-width:500px;font-size:18px}
+.cta{display:inline-block;background:var(--green);color:#fff;padding:13px 24px;border-radius:100px;font-weight:700;margin-top:12px}
+.cta:hover{background:#173e2e}
+.status{display:inline-flex;gap:8px;align-items:center;border:1px solid var(--line);border-radius:50px;padding:6px 12px;font-size:12px;color:var(--green);font-weight:650}
+.status:before{content:"";width:8px;height:8px;border-radius:50%;background:#43845b}
+.hero-visual{background:var(--light);border:1px solid var(--line);border-radius:32px;min-height:360px;display:grid;place-items:center;position:relative;padding:22px}
+.hero-visual svg{width:100%;max-width:350px;display:block}
+.visual-note{font-size:12px;color:var(--muted);text-align:center;margin:0}
+.features{border-top:1px solid var(--line)}
+.intro{max-width:660px}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:30px}
+.card{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+.card .num{display:grid;place-items:center;width:39px;height:39px;border-radius:12px;background:var(--light);color:var(--green);font-size:14px;font-weight:750;margin-bottom:18px}
+.card p{margin-bottom:0;font-size:15px}
+.faq-section{background:var(--light);border-block:1px solid var(--line)}
+.faq-grid{display:grid;grid-template-columns:1fr 1.8fr;gap:48px;align-items:start}
+details{background:white;border:1px solid var(--line);border-radius:14px;margin:0 0 10px;padding:0 18px}
+summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:17px 0;font-weight:650;line-height:1.4}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";flex:none;font-size:23px;line-height:1;color:var(--green)}
+details[open] summary:after{content:"−"}
+details p{font-size:15px;margin:0 0 18px}
+.team{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.team p{margin:0;max-width:630px}
+footer{border-top:1px solid var(--line);padding:24px 0;font-size:13px;color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+@media(max-width:760px){.wrap{padding:0 20px}.hero,.faq-grid{grid-template-columns:1fr;gap:28px}.hero{min-height:unset}.hero-visual{min-height:300px}.cards{grid-template-columns:1fr}.hero-visual svg{max-width:280px}section{padding:48px 0}}
+@media(max-width:420px){header .wrap{padding-block:14px}nav{gap:15px;font-size:13px}.logo{font-size:19px}h1{font-size:46px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="wrap">
+    <a class="logo" href="#main" aria-label="Smart Can home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="10" fill="#215a42"/><path d="M9 17c0-6 5-9 14-9 0 9-3 14-9 14-2 0-4-2-5-5Z" fill="#c7e9b9"/><path d="m9 24 9-10" fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round"/></svg>
+      Smart Can
+    </a>
+    <nav aria-label="Main navigation"><a href="#about">About</a><a href="#faq">FAQ</a><a href="#team">Team</a></nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="wrap hero">
+    <div>
+      <p class="eyebrow">A smarter approach to everyday waste</p>
+      <h1>Waste less.<br><span>Live smarter.</span></h1>
+      <p class="lead">Meet Smart Can, a household waste-sorting concept that combines AI-powered recognition, automatic separation and helpful insights to make sustainable living easier.</p>
+      <a class="cta" href="#faq">Explore the FAQ &nbsp; →</a>
+    </div>
+    <div class="hero-visual">
+      <svg viewBox="0 0 360 345" role="img" aria-labelledby="bin-title">
+        <title id="bin-title">Illustrative Smart Can concept with a scanning indicator and three waste compartments</title>
+        <ellipse cx="181" cy="307" rx="123" ry="17" fill="#d7e3d5"/>
+        <rect x="76" y="62" width="208" height="235" rx="27" fill="#213a30"/>
+        <rect x="86" y="68" width="188" height="218" rx="23" fill="#fdfefa"/>
+        <rect x="76" y="45" width="208" height="50" rx="21" fill="#b9ceba"/>
+        <rect x="104" y="55" width="152" height="18" rx="9" fill="#203b30"/>
+        <circle cx="180" cy="64" r="4" fill="#b3eb92"/>
+        <path d="M154 107h-12v12m64-12h12v12m-76 34v12h12m64-12v12h-12" fill="none" stroke="#4b9167" stroke-width="3" stroke-linecap="round"/>
+        <path d="M169 118h22l4 10v24h-30v-24z" stroke="#659275" fill="#e7f0e3" stroke-width="2" stroke-linejoin="round"/>
+        <path d="M175 115h10" stroke="#659275" stroke-width="4" stroke-linecap="round"/>
+        <path d="M144 136h72" stroke="#54b87b" stroke-width="2" stroke-dasharray="5 4"/>
+        <rect x="114" y="184" width="132" height="29" rx="14.5" fill="#e4f0e1"/>
+        <circle cx="131" cy="198.5" r="4" fill="#32855b"/>
+        <text x="182" y="203" font-size="11" font-family="system-ui,sans-serif" font-weight="700" text-anchor="middle" fill="#215a42">SMART SORTING</text>
+        <g>
+          <rect x="105" y="230" width="45" height="43" rx="9" fill="#d9eade"/>
+          <rect x="158" y="230" width="45" height="43" rx="9" fill="#f3e7cd"/>
+          <rect x="211" y="230" width="45" height="43" rx="9" fill="#e2e6e1"/>
+          <text x="127.5" y="255" text-anchor="middle" font-size="9" font-weight="700" fill="#215a42">RECYCLE</text>
+          <text x="180.5" y="255" text-anchor="middle" font-size="9" font-weight="700" fill="#755625">ORGANIC</text>
+          <text x="233.5" y="255" text-anchor="middle" font-size="9" font-weight="700" fill="#4e5d55">WASTE</text>
+        </g>
+      </svg>
+      <p class="visual-note">Illustrative product concept · not a finished device</p>
+    </div>
+  </section>
+
+  <section class="features" id="about">
+    <div class="wrap">
+      <p class="eyebrow">The concept</p>
+      <h2>A little less guesswork.</h2>
+      <p class="intro">Our research found that recycling often becomes inconvenient or confusing. Smart Can is designed around three priorities: convenience, clarity and trust.</p>
+      <div class="cards">
+        <article class="card"><span class="num">01</span><h3>Identify</h3><p>Computer vision is intended to recognize common household waste and determine its appropriate category.</p></article>
+        <article class="card"><span class="num">02</span><h3>Sort</h3><p>An automatic mechanism would direct waste into separate compartments, reducing the need for manual sorting.</p></article>
+        <article class="card"><span class="num">03</span><h3>Understand</h3><p>A companion app would provide sorting history, bin status and practical sustainability insights.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq-section" id="faq">
+    <div class="wrap faq-grid">
+      <div>
+        <p class="eyebrow">Frequently asked questions</p>
+        <h2>Good questions.<br>Clear answers.</h2>
+        <p>Learn about Smart Can, what we are designing, and what is still in development.</p>
+        <span class="status">In development</span>
+      </div>
+      <div>
+        <details open><summary>What is Smart Can?</summary><p>Smart Can is a senior project concept for an AI-assisted household trash can that aims to identify and automatically separate waste into the appropriate compartments.</p></details>
+        <details><summary>How would Smart Can identify waste?</summary><p>Our proposed system uses a camera and a computer vision model to classify items before directing them to the appropriate compartment. Model training and real-world validation are planned development steps.</p></details>
+        <details><summary>What types of waste will it support?</summary><p>We are exploring common household recycling, organic waste and general trash. Supported materials and sorting rules will be finalized through engineering and testing.</p></details>
+        <details><summary>What happens if Smart Can sorts something incorrectly?</summary><p>Our proposed companion app includes a way to review sorting history and report classification errors, helping users understand and flag incorrect decisions.</p></details>
+        <details><summary>Will I be able to see when a bin is full?</summary><p>Bin capacity monitoring is a proposed feature that would help users check the status of individual compartments and know when they need attention.</p></details>
+        <details><summary>How would the camera protect my privacy?</summary><p>The camera is intended to focus on discarded items. Image handling, storage and privacy safeguards will need to be defined and tested before deployment.</p></details>
+        <details><summary>Can I purchase Smart Can?</summary><p>Not yet. Smart Can is currently a student-led product concept. Our next steps include design validation, hardware engineering, AI development and MVP testing.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section id="team">
+    <div class="wrap team">
+      <div><p class="eyebrow">Behind the concept</p><h2>Built with purpose.</h2><p>Smart Can is a student-led senior project by Team 7 at California State University, Long Beach, exploring how technology can make responsible waste disposal more accessible.</p></div>
+      <span class="status">CECS 491A · Team 7</span>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap"><span>© 2026 Smart Can · Student project</span><a href="#main">Back to top ↑</a></div></footer>
+</body>
+</html>
